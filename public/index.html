@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ms">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Apehtech Monitor</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">Apehtech <span>Monitor</span></div>
+    <div class="topbar-right">
+      <span id="lastUpdated" class="muted">Memuatkan…</span>
+      <label class="auto"><input type="checkbox" id="autoRefresh" checked /> Auto-refresh</label>
+      <button id="refreshBtn" class="btn">Semak sekarang</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="summary" id="summary"></section>
+    <nav class="tabs" id="tabs"></nav>
+    <section class="panel" id="panel"></section>
+  </main>
+
+  <footer class="footer">
+    Apehtech Monitor · data langsung dari Supabase · auto-refresh setiap 60s
+  </footer>
+
+  <script src="/app.js"></script>
+</body>
+</html>

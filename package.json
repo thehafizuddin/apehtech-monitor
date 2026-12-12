@@ -1,0 +1,12 @@
+{
+  "name": "apehtech-monitor",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Apehtech Monitor — dashboard untuk pantau status website, hosting, langganan dan notifikasi.",
+  "scripts": {
+    "deploy": "wrangler pages deploy public --project-name apehtech-monitor"
+  },
+  "devDependencies": {
+    "wrangler": "^3.90.0"
+  }
+}
